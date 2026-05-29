@@ -1,0 +1,6 @@
+# Ignore Python cache folders anywhere in the project
+**/__pycache__/
+
+# Ignore the environment variables file at the root
+.env
+walkthrough.md
